@@ -3,7 +3,7 @@
   hosts: ec2
   become: yes
   vars:
-    repo_url: https://github.com/AP780/comp3050-week12-deploy.git
+    repo_url: https://github.com/AP780/week12-deploy-v2.git
     deploy_dir: /opt/project
   tasks:
     - name: Install Docker and Git
